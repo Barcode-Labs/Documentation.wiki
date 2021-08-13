@@ -1,0 +1,9 @@
+- [FIRST LAYER ISSUES]()
+  - Clean that build plate with iso alcohol
+  - Ensure that the tool head is properly secured and doesn't wiggle
+  - Check if that the bed is properly secured
+  - Check that the probe is properly secured
+  - Recheck the Z offset adjustment
+- [OVERHANG ISSUES]()
+- [NOZZLE IS STRIKING INFILL]()
+  - `Printer Settings -> Infill -> Advanced -> Only Retract when Crossing Perimeters`
