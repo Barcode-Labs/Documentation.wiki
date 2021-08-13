@@ -1,5 +1,5 @@
 ## 3d Printer Documentation
-### [Main Menu](/)
+### [Main Menu]()
 ### [Tuning](3d-Printer-Tuning)
 ### Troubleshooting
 ### Maintenance
