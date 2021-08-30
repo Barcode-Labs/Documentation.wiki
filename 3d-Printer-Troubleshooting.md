@@ -7,3 +7,4 @@
 - [OVERHANG ISSUES]()
 - [NOZZLE IS STRIKING INFILL]()
   - `Printer Settings -> Infill -> Advanced -> Only Retract when Crossing Perimeters`
+- [PERIMETER GAP]()
